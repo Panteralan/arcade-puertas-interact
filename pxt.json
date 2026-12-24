@@ -1,0 +1,27 @@
+{
+    "name": "arcade-puertas-interact",
+    "version": "0.7.0",
+    "description": "Puertas entre tilemaps e interacción con el botón A para MakeCode Arcade",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "README.md",
+        "puertas.ts",
+        "interact.ts",
+        "docs/conectar-puertas.md",
+        "docs/en-una-puerta.md",
+        "docs/pertenece-a.md",
+        "docs/primera-vez.md",
+        "docs/recordar-sprites.md",
+        "docs/usar-las-puertas.md",
+        "docs/viaja-con-el-jugador.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
